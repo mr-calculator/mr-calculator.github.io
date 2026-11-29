@@ -1185,17 +1185,20 @@ const sortedCostumes = computed<ListCostume[]>(() => {
         list = list.filter(i => collection.value!.items.includes(i.id));
 
     list.sort((a, b) => {
+        const da = a.releaseDate ?? '';
+        const db = b.releaseDate ?? '';
+        // defaults to date-desc (when costumeSort != 'date-*')
+        const dateSortValue = costumeSort.value === 'date-asc' ? da.localeCompare(db) : db.localeCompare(da);
+
         if (costumeSort.value === 'rarity')
-            return (RARITY_ORDER.indexOf(a.rarity) ?? 3) - (RARITY_ORDER.indexOf(b.rarity) ?? 3);
+            return (RARITY_ORDER.indexOf(a.rarity) ?? 3) - (RARITY_ORDER.indexOf(b.rarity) ?? 3) || dateSortValue;
 
         if (costumeSort.value === 'name-asc')
             return a.name.localeCompare(b.name);
         if (costumeSort.value === 'name-desc')
             return b.name.localeCompare(a.name);
 
-        const da = a.releaseDate ?? '';
-        const db = b.releaseDate ?? '';
-        return costumeSort.value === 'date-asc' ? da.localeCompare(db) : db.localeCompare(da);
+        return dateSortValue;
     });
 
     return list.map(c => ({

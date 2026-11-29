@@ -1,5 +1,47 @@
 [
   {
+    "sha": "93d8f902dea1f2d9d6580eb900804acf660ec916",
+    "node_id": "C_kwDORv7rQ9oAKDkzZDhmOTAyZGVhMWYyZDlkNjU4MGViOTAwODA0YWNmNjYwZWM5MTY",
+    "commit": {
+      "author": {
+        "name": "mr-calculator",
+        "email": "mr-calculator.estimate510@slmails.com",
+        "date": "2026-11-26T22:08:46Z"
+      },
+      "committer": {
+        "name": "mr-calculator",
+        "email": "mr-calculator.estimate510@slmails.com",
+        "date": "2026-11-26T22:08:46Z"
+      },
+      "message": "- Added new costumes, achievements, and achievement rewards that were missing\n- Added the ability to change the profile season banner (also applies to sharing an image/link)\n- Added the ability to change your level (by clicking on your name, the modal now has a second field for level)",
+      "tree": {
+        "sha": "dff02aaf76549f61b2d91e916c9c71838970d8ad",
+        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/trees/dff02aaf76549f61b2d91e916c9c71838970d8ad"
+      },
+      "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/commits/93d8f902dea1f2d9d6580eb900804acf660ec916",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/93d8f902dea1f2d9d6580eb900804acf660ec916",
+    "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/93d8f902dea1f2d9d6580eb900804acf660ec916",
+    "comments_url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/93d8f902dea1f2d9d6580eb900804acf660ec916/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "257f6e3ab3c585e44dc81ce8ffdf7dd6e2c1a774",
+        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/257f6e3ab3c585e44dc81ce8ffdf7dd6e2c1a774",
+        "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/257f6e3ab3c585e44dc81ce8ffdf7dd6e2c1a774"
+      }
+    ]
+  },
+  {
     "sha": "257f6e3ab3c585e44dc81ce8ffdf7dd6e2c1a774",
     "node_id": "C_kwDORv7rQ9oAKDI1N2Y2ZTNhYjNjNTg1ZTQ0ZGM4MWNlOGZmZGY3ZGQ2ZTJjMWE3NzQ",
     "commit": {
@@ -5289,48 +5331,6 @@
         "sha": "859f5a6ce7c8663e9220b7d8d7ab08d9df941b20",
         "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/859f5a6ce7c8663e9220b7d8d7ab08d9df941b20",
         "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/859f5a6ce7c8663e9220b7d8d7ab08d9df941b20"
-      }
-    ]
-  },
-  {
-    "sha": "c924e74e854581c40f8b7f516219c50782746434",
-    "node_id": "C_kwDORv7rQ9oAKGM5MjRlNzRlODU0NTgxYzQwZjhiN2Y1MTYyMTljNTA3ODI3NDY0MzQ",
-    "commit": {
-      "author": {
-        "name": "mr-calculator",
-        "email": "mr-calculator.estimate510@slmails.com",
-        "date": "2026-04-16T23:11:57Z"
-      },
-      "committer": {
-        "name": "mr-calculator",
-        "email": "mr-calculator.estimate510@slmails.com",
-        "date": "2026-04-16T23:11:57Z"
-      },
-      "message": "Tested and made sure that the featured UI elements will be removed during csr/hydration after 15 days. Generation will still have them for SEO.",
-      "tree": {
-        "sha": "f4380a89fcf0d200112551ec36619e24aaef6eda",
-        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/trees/f4380a89fcf0d200112551ec36619e24aaef6eda"
-      },
-      "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/commits/c924e74e854581c40f8b7f516219c50782746434",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/c924e74e854581c40f8b7f516219c50782746434",
-    "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/c924e74e854581c40f8b7f516219c50782746434",
-    "comments_url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/c924e74e854581c40f8b7f516219c50782746434/comments",
-    "author": null,
-    "committer": null,
-    "parents": [
-      {
-        "sha": "632e0c6771e5d61b97fe2697f04e4a5b87c4b63c",
-        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/632e0c6771e5d61b97fe2697f04e4a5b87c4b63c",
-        "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/632e0c6771e5d61b97fe2697f04e4a5b87c4b63c"
       }
     ]
   }

@@ -399,13 +399,18 @@ const sortedCostumes = computed(() => {
     });
 
     list.sort((a, b) => {
-        if (costumeSort.value === 'rarity') {
-            return (RARITY_ORDER.indexOf(a.rarity) ?? 3) - (RARITY_ORDER.indexOf(b.rarity) ?? 3);
-        }
-
         const da = a.releaseDate ?? '';
         const db = b.releaseDate ?? '';
-        return costumeSort.value === 'date-asc' ? da.localeCompare(db) : db.localeCompare(da);
+        // defaults to date-desc (when costumeSort == 'rarity')
+        const dateSortValue = costumeSort.value === 'date-asc' ? da.localeCompare(db) : db.localeCompare(da);
+
+        if (costumeSort.value === 'rarity') {
+            const raritySortValue = (RARITY_ORDER.indexOf(a.rarity) ?? 3) - (RARITY_ORDER.indexOf(b.rarity) ?? 3);
+            // if the values are equal (0), default to date
+            return raritySortValue || dateSortValue;
+        }
+
+        return dateSortValue;
     });
 
     return list;

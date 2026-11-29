@@ -218,9 +218,9 @@ const aggregatedRewards = computed(() => {
     })
 
     if (props.showAllLevels) {
-        const emptyReward: () => [Reward[], ProficiencyRank?] = () => [
+        const emptyReward: (level: number) => [Reward[], ProficiencyRank?] = (level) => [
             [{
-                level: 0,
+                level,
                 name: 'No Reward',
                 icon: tex('none'),
             }]
@@ -228,7 +228,7 @@ const aggregatedRewards = computed(() => {
 
         for (let level = min; level <= max; level++)
             if (!aggregated.has(level))
-                aggregated.set(level, emptyReward())
+                aggregated.set(level, emptyReward(level))
 
         aggregated = new Map([...aggregated.entries()].sort((entry1, entry2) => entry1[0] - entry2[0]));
     }
