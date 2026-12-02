@@ -1,5 +1,47 @@
 [
   {
+    "sha": "294d54dd0f56f01f81a288e407d2cdbe194a6368",
+    "node_id": "C_kwDORv7rQ9oAKDI5NGQ1NGRkMGY1NmYwMWY4MWEyODhlNDA3ZDJjZGJlMTk0YTYzNjg",
+    "commit": {
+      "author": {
+        "name": "mr-calculator",
+        "email": "mr-calculator.estimate510@slmails.com",
+        "date": "2026-11-29T07:22:05Z"
+      },
+      "committer": {
+        "name": "mr-calculator",
+        "email": "mr-calculator.estimate510@slmails.com",
+        "date": "2026-11-29T07:22:05Z"
+      },
+      "message": "Fixed issue when clicking on reward icon (in current level/goal selection screen) setting level to 0\nImproved sorting of costumes when sorting by a category (now defaults to date of release when categories are equal)",
+      "tree": {
+        "sha": "a9ebc2671d744589406cbe720e61831a3c7b3a9b",
+        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/trees/a9ebc2671d744589406cbe720e61831a3c7b3a9b"
+      },
+      "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/commits/294d54dd0f56f01f81a288e407d2cdbe194a6368",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/294d54dd0f56f01f81a288e407d2cdbe194a6368",
+    "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/294d54dd0f56f01f81a288e407d2cdbe194a6368",
+    "comments_url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/294d54dd0f56f01f81a288e407d2cdbe194a6368/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "93d8f902dea1f2d9d6580eb900804acf660ec916",
+        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/93d8f902dea1f2d9d6580eb900804acf660ec916",
+        "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/93d8f902dea1f2d9d6580eb900804acf660ec916"
+      }
+    ]
+  },
+  {
     "sha": "93d8f902dea1f2d9d6580eb900804acf660ec916",
     "node_id": "C_kwDORv7rQ9oAKDkzZDhmOTAyZGVhMWYyZDlkNjU4MGViOTAwODA0YWNmNjYwZWM5MTY",
     "commit": {
@@ -5284,53 +5326,6 @@
         "sha": "5c72731f018bd71ba091a407ee7763d807f0b252",
         "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/5c72731f018bd71ba091a407ee7763d807f0b252",
         "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/5c72731f018bd71ba091a407ee7763d807f0b252"
-      }
-    ]
-  },
-  {
-    "sha": "5c72731f018bd71ba091a407ee7763d807f0b252",
-    "node_id": "C_kwDORv7rQ9oAKDVjNzI3MzFmMDE4YmQ3MWJhMDkxYTQwN2VlNzc2M2Q4MDdmMGIyNTI",
-    "commit": {
-      "author": {
-        "name": "mr-calculator",
-        "email": "mr-calculator.estimate510@slmails.com",
-        "date": "2026-04-16T23:19:46Z"
-      },
-      "committer": {
-        "name": "mr-calculator",
-        "email": "mr-calculator.estimate510@slmails.com",
-        "date": "2026-04-16T23:19:46Z"
-      },
-      "message": "Merge branch 'main' into feature/new-hero-promo",
-      "tree": {
-        "sha": "03ab192e5186ca3cda9d7bac9032057cf1b2b959",
-        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/trees/03ab192e5186ca3cda9d7bac9032057cf1b2b959"
-      },
-      "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/commits/5c72731f018bd71ba091a407ee7763d807f0b252",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/5c72731f018bd71ba091a407ee7763d807f0b252",
-    "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/5c72731f018bd71ba091a407ee7763d807f0b252",
-    "comments_url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/5c72731f018bd71ba091a407ee7763d807f0b252/comments",
-    "author": null,
-    "committer": null,
-    "parents": [
-      {
-        "sha": "c924e74e854581c40f8b7f516219c50782746434",
-        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/c924e74e854581c40f8b7f516219c50782746434",
-        "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/c924e74e854581c40f8b7f516219c50782746434"
-      },
-      {
-        "sha": "859f5a6ce7c8663e9220b7d8d7ab08d9df941b20",
-        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/859f5a6ce7c8663e9220b7d8d7ab08d9df941b20",
-        "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/859f5a6ce7c8663e9220b7d8d7ab08d9df941b20"
       }
     ]
   }

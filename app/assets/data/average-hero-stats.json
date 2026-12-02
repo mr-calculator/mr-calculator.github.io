@@ -226,5 +226,9 @@
     "gorr-the-god-butcher": {
         "damage": 15502.415628847808,
         "finals": 8.6
+    },
+    "nightcrawler": {
+        "heal": 20722.216952624545,
+        "kos_assists": 38.21631014340898
     }
 }

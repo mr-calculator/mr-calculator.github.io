@@ -682,12 +682,26 @@ export const CHANGELOG = (): ChangeLogEntry[] => [
             number: '2.9.1',
             date: 'November 27, 2026',
             time: '10:09 PM',
+            commitSha: '93d8f902dea1f2d9d6580eb900804acf660ec916'
         },
         title: 'New Costumes, Achievements, and Season Banner/Lvl Profile changes',
         description: `Added new costumes, achievements, and achievement rewards that were missing`,
         list: [
             'Added the ability to change the profile season banner (also applies to sharing an image/link)',
             'Added the ability to change your level (by clicking on your name, the modal now has a second field for level)',
+        ]
+    },
+    {
+        version: {
+            number: '2.9.2',
+            date: 'December 2, 2026',
+            time: '8:36 AM',
+        },
+        title: 'Performed regular maintenance',
+        description: `Added a new costume, new nameplates, new frames, and generic average stats for Nightcrawler.<br/>The new nameplates have been automatically exported from the game (static image only) without any data regarding them — this is a temporary solution to the lack of updates of the wiki page.`,
+        list: [
+            'Fixed an issue when clicking on a reward icon (in current level/goal selection screen) that was setting the level to 0',
+            'Improved sorting of costumes when sorting by a category (now defaults to date of release when categories are equal)'
         ]
     },
 ];

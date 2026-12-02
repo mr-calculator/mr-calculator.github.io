@@ -36,6 +36,8 @@ scripts/*
 !scripts/parse-costumes/*
 !scripts/parse-nameplates
 !scripts/parse-nameplates/*
+!scripts/autoimport-nameplates
+!scripts/autoimport-nameplates/*
 !scripts/generate-hero-seo-image
 !scripts/generate-hero-seo-image/*
 !scripts/tsconfig.json

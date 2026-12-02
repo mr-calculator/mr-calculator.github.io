@@ -33,7 +33,7 @@ const NAMEPLATE_IMAGES_PATH = 'Show/Nameplate/img_nameplate_%NAMEPLATE_ID%';
 const NAMEPLATE_ICONS_PATH = 'Show/Playerhead/img_playerhead_%NAMEPLATE_ID%';
 
 /**
- * In case a nameplate is not found in the common path for nameplates, add it's special path here
+ * In case a nameplate is not found in the common path for nameplates, add its special path here
  */
 const NAMEPLATE_SPECIFIC_PATHS: Record<string, [image: string, icon: string]> = {
     "31054206": [

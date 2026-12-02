@@ -168,5 +168,43 @@
         "source": "Reach Diamond III",
         "sourceLink": "/wiki/Competitive",
         "releaseDate": "2026-07-10"
+    },
+
+    {
+        "id": "0270019",
+        "name": "Godbomb",
+        "rarity": "rare",
+        "category": "Competitive (S10)",
+        "source": "Reach Platinum III",
+        "sourceLink": "/wiki/Competitive",
+        "releaseDate": "2026-09-11"
+    },
+    {
+        "id": "0270020",
+        "name": "Divine Tempest",
+        "rarity": "epic",
+        "category": "Competitive (S10)",
+        "source": "Reach Diamond III",
+        "sourceLink": "/wiki/Competitive",
+        "releaseDate": "2026-09-11"
+    },
+
+    {
+        "id": "0270021",
+        "name": "Smoke & Steel",
+        "rarity": "rare",
+        "category": "Competitive (S11)",
+        "source": "Reach Platinum III",
+        "sourceLink": "/wiki/Competitive",
+        "releaseDate": "2026-11-13"
+    },
+    {
+        "id": "0270022",
+        "name": "Hopesword",
+        "rarity": "epic",
+        "category": "Competitive (S11)",
+        "source": "Reach Diamond III",
+        "sourceLink": "/wiki/Competitive",
+        "releaseDate": "2026-11-13"
     }
 ]
