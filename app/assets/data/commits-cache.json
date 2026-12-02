@@ -1,5 +1,47 @@
 [
   {
+    "sha": "cdc63a94a3f54903dc8a130fb150c6eee96a18fb",
+    "node_id": "C_kwDORv7rQ9oAKGNkYzYzYTk0YTNmNTQ5MDNkYzhhMTMwZmIxNTBjNmVlZTk2YTE4ZmI",
+    "commit": {
+      "author": {
+        "name": "mr-calculator",
+        "email": "mr-calculator.estimate510@slmails.com",
+        "date": "2026-12-02T08:34:46Z"
+      },
+      "committer": {
+        "name": "mr-calculator",
+        "email": "mr-calculator.estimate510@slmails.com",
+        "date": "2026-12-02T08:34:46Z"
+      },
+      "message": "Performed regular maintenance\n\nAdded a new costume, new nameplates, new frames, and generic average stats for Nightcrawler.\nThe new nameplates have been automatically exported from the game (static image only) without any data regarding them — this is a temporary solution to the lack of updates of the wiki page.",
+      "tree": {
+        "sha": "72afe90c2dc5403c4b06aee8fb1de4b8e6a2b0c2",
+        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/trees/72afe90c2dc5403c4b06aee8fb1de4b8e6a2b0c2"
+      },
+      "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/commits/cdc63a94a3f54903dc8a130fb150c6eee96a18fb",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/cdc63a94a3f54903dc8a130fb150c6eee96a18fb",
+    "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/cdc63a94a3f54903dc8a130fb150c6eee96a18fb",
+    "comments_url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/cdc63a94a3f54903dc8a130fb150c6eee96a18fb/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "294d54dd0f56f01f81a288e407d2cdbe194a6368",
+        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/294d54dd0f56f01f81a288e407d2cdbe194a6368",
+        "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/294d54dd0f56f01f81a288e407d2cdbe194a6368"
+      }
+    ]
+  },
+  {
     "sha": "294d54dd0f56f01f81a288e407d2cdbe194a6368",
     "node_id": "C_kwDORv7rQ9oAKDI5NGQ1NGRkMGY1NmYwMWY4MWEyODhlNDA3ZDJjZGJlMTk0YTYzNjg",
     "commit": {
@@ -5284,48 +5326,6 @@
         "sha": "fc93bb604b472799f8fc0fc5713b85bf44903b8e",
         "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/fc93bb604b472799f8fc0fc5713b85bf44903b8e",
         "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/fc93bb604b472799f8fc0fc5713b85bf44903b8e"
-      }
-    ]
-  },
-  {
-    "sha": "fc93bb604b472799f8fc0fc5713b85bf44903b8e",
-    "node_id": "C_kwDORv7rQ9oAKGZjOTNiYjYwNGI0NzI3OTlmOGZjMGZjNTcxM2I4NWJmNDQ5MDNiOGU",
-    "commit": {
-      "author": {
-        "name": "mr-calculator",
-        "email": "mr-calculator.estimate510@slmails.com",
-        "date": "2026-04-17T16:10:44Z"
-      },
-      "committer": {
-        "name": "mr-calculator",
-        "email": "mr-calculator.estimate510@slmails.com",
-        "date": "2026-04-17T16:10:44Z"
-      },
-      "message": "Added Black Cat\n\nAdded Black Cat to the calculator without generic stats (will add later - when averages are more accurate)\nMade slight optimisations and bug fixes.\nRefreshed White Fox generic average stats with data from S7.0.\nAdded new hero promotional UI elements to help players more easily get to the new hero's page.\n\nAdded Black Cat\nRefreshed White Fox generic average stats with data from S7.0\nModified add-hero script to allow season selection for data scrape\nAdded new hero promotional UI elements that show up on the landing and hero list pages\nFixed a hydration issue with the new hero promo role\nFixed hydration issues with the scrolling lord display at the bottom of the landing page\nFixed reactive components when using modals, changed to markRaw\nAdded a temporary popup to explain the new quick current level/proficiency points editing features on hero pages, which adds a new localStorage preference k/v\nModified import/download pages to accomodate possible version mismatches and resolve them automatically (upgrading older exported data files to the newer version by filling in with defaults)\nModified commit list caching mechanism to use an authenticated GitHub API request, since I literally just got rate limited as writing this",
-      "tree": {
-        "sha": "c67602fbe9914497ac8a4dc170e0a5194afc3bbd",
-        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/trees/c67602fbe9914497ac8a4dc170e0a5194afc3bbd"
-      },
-      "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/commits/fc93bb604b472799f8fc0fc5713b85bf44903b8e",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/fc93bb604b472799f8fc0fc5713b85bf44903b8e",
-    "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/fc93bb604b472799f8fc0fc5713b85bf44903b8e",
-    "comments_url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/fc93bb604b472799f8fc0fc5713b85bf44903b8e/comments",
-    "author": null,
-    "committer": null,
-    "parents": [
-      {
-        "sha": "5c72731f018bd71ba091a407ee7763d807f0b252",
-        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/5c72731f018bd71ba091a407ee7763d807f0b252",
-        "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/5c72731f018bd71ba091a407ee7763d807f0b252"
       }
     ]
   }

@@ -696,6 +696,7 @@ export const CHANGELOG = (): ChangeLogEntry[] => [
             number: '2.9.2',
             date: 'December 2, 2026',
             time: '8:36 AM',
+            commitSha: 'cdc63a94a3f54903dc8a130fb150c6eee96a18fb'
         },
         title: 'Performed regular maintenance',
         description: `Added a new costume, new nameplates, new frames, and generic average stats for Nightcrawler.<br/>The new nameplates have been automatically exported from the game (static image only) without any data regarding them — this is a temporary solution to the lack of updates of the wiki page.`,

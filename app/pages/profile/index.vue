@@ -160,7 +160,9 @@
                                 </div>
                             </div>
                             <div class="panel favourites">
-                                <span class="bar">Other</span>
+                                <div class="bar">
+                                    <h3>Other</h3>
+                                </div>
 
                                 <div class="item">
                                     <Tex
