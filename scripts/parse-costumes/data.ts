@@ -14,6 +14,7 @@ export const WIKI_HERO_ID_MAP: Record<string, string> = {
     "Deadpool":                 "deadpool",
     "Devil Dinosaur":           "devil-dinosaur",
     "Doctor Strange":           "doctor-strange",
+    "Dracula":                  "dracula",
     "Elsa Bloodstone":          "elsa-bloodstone",
     "Emma Frost":               "emma-frost",
     "Gambit":                   "gambit",

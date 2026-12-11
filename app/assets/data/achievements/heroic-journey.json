@@ -1098,5 +1098,25 @@
     "rarity": "copper",
     "requirement": 1,
     "reward": 5
+  },
+  {
+    "owner": "dracula",
+    "id": "6cc2313e-f9e0-49ea-be1d-54674680ddd8_blood-feud",
+    "title": "Blood Feud",
+    "description": "As Dracula, take down an enemy Blade.",
+    "category": "heroic-journey",
+    "rarity": "copper",
+    "requirement": 1,
+    "reward": 5
+  },
+  {
+    "owner": "dracula",
+    "id": "68ff0764-69ea-4a17-a7ab-403fa6765f93_legion-of-the-night",
+    "title": "Legion of the Night",
+    "description": "As Dracula, transform 5 teammates into Thralls with a single use of Eternal Night.",
+    "category": "heroic-journey",
+    "rarity": "silver",
+    "requirement": 1,
+    "reward": 10
   }
 ]

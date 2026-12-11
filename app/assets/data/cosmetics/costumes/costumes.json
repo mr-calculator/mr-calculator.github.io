@@ -338,6 +338,19 @@
             "sourceLink": "/wiki/Category:Lucky_Draw_Costumes",
             "theme": "Swimsuit Special",
             "releaseDate": "2026-08-13"
+        },
+        {
+            "heroId": "magik",
+            "id": "1029002",
+            "wikiLink": "/wiki/Amethyst_Abyss",
+            "name": "AMETHYST ABYSS",
+            "rarity": "legendary",
+            "customizable": true,
+            "category": "Lucky Draw",
+            "source": "Lucky Draw Costumes",
+            "sourceLink": "/wiki/Category:Lucky_Draw_Costumes",
+            "theme": "Rivals' Day 2026",
+            "releaseDate": "2026-12-04"
         }
     ],
     "rocket-raccoon": [
@@ -1155,6 +1168,19 @@
             "sourceLink": "/wiki/Krakoan_Reels_Vol.2",
             "theme": "Swimsuit Special",
             "releaseDate": "2026-08-13"
+        },
+        {
+            "heroId": "star-lord",
+            "id": "1043002",
+            "wikiLink": "/wiki/Game-Lord",
+            "name": "GAME-LORD",
+            "rarity": "epic",
+            "customizable": false,
+            "category": "Limited Time",
+            "source": "Shop/Limited-Time Costumes",
+            "sourceLink": "/wiki/Costumes/Limited-Time_Costumes",
+            "theme": "Gaming Life",
+            "releaseDate": "2026-12-04"
         }
     ],
     "mantis": [
@@ -1557,6 +1583,19 @@
             "source": "Shop",
             "sourceLink": "/wiki/Category:Permanent_Costumes",
             "releaseDate": "2026-11-06"
+        },
+        {
+            "heroId": "spider-man",
+            "id": "1036002",
+            "wikiLink": "/wiki/Winter_Neighbor",
+            "name": "WINTER NEIGHBOR",
+            "rarity": "epic",
+            "customizable": false,
+            "category": "Limited Time",
+            "source": "Shop/Limited-Time Costumes",
+            "sourceLink": "/wiki/Costumes/Limited-Time_Costumes",
+            "theme": "Winter Holiday 2026",
+            "releaseDate": "2026-12-11"
         }
     ],
     "ironman": [
@@ -2272,6 +2311,19 @@
             "sourceLink": "/wiki/Infinity_Finale",
             "theme": "Marvel Cinematic Universe",
             "releaseDate": "2026-10-09"
+        },
+        {
+            "heroId": "black-panther",
+            "id": "1026002",
+            "wikiLink": "/wiki/Polar_Panther",
+            "name": "POLAR PANTHER",
+            "rarity": "epic",
+            "customizable": false,
+            "category": "Premium Event Reward",
+            "source": "Merry Winter Night",
+            "sourceLink": "/wiki/Merry_Winter_Night",
+            "theme": "Winter Holiday 2026",
+            "releaseDate": "2026-12-11"
         }
     ],
     "hawkeye": [
@@ -3500,6 +3552,19 @@
             "source": "Twitch Drops",
             "sourceLink": "/wiki/Twitch_Drops",
             "releaseDate": "2026-11-29"
+        },
+        {
+            "heroId": "black-widow",
+            "id": "1033003",
+            "wikiLink": "/wiki/Frostbite_Fairy",
+            "name": "FROSTBITE FAIRY",
+            "rarity": "legendary",
+            "customizable": true,
+            "category": "Limited Time",
+            "source": "Shop/Limited-Time Costumes",
+            "sourceLink": "/wiki/Costumes/Limited-Time_Costumes",
+            "theme": "Winter Holiday 2026",
+            "releaseDate": "2026-12-11"
         }
     ],
     "winter-soldier": [
@@ -3908,6 +3973,19 @@
             "sourceLink": "/wiki/Category:Permanent_Costumes",
             "theme": "Marvel Games",
             "releaseDate": "2026-10-30"
+        },
+        {
+            "heroId": "storm",
+            "id": "1015002",
+            "wikiLink": "/wiki/Sapphire_Storm",
+            "name": "SAPPHIRE STORM",
+            "rarity": "legendary",
+            "customizable": true,
+            "category": "Lucky Draw",
+            "source": "Lucky Draw Costumes",
+            "sourceLink": "/wiki/Category:Lucky_Draw_Costumes",
+            "theme": "Rivals' Day 2026",
+            "releaseDate": "2026-12-04"
         }
     ],
     "squirrel-girl": [
@@ -4539,6 +4617,18 @@
             "sourceLink": "/wiki/Costumes/Limited-Time_Costumes",
             "theme": "Gaming Life",
             "releaseDate": "2026-11-26"
+        },
+        {
+            "heroId": "moon-knight",
+            "id": "1030004",
+            "wikiLink": "/wiki/Will_of_Galacta_(Moon_Knight)",
+            "name": "WILL OF GALACTA",
+            "rarity": "rare",
+            "customizable": false,
+            "category": "Twitch Drop",
+            "source": "Twitch Drops",
+            "sourceLink": "/wiki/Twitch_Drops",
+            "releaseDate": "2026-12-11"
         }
     ],
     "magneto": [
@@ -5397,6 +5487,19 @@
             "sourceLink": "/wiki/Jeff%27s_Dream_Eater",
             "theme": "Pajama Party",
             "releaseDate": "2026-09-17"
+        },
+        {
+            "heroId": "rogue",
+            "id": "1065002",
+            "wikiLink": "/wiki/Jingle_Belle",
+            "name": "JINGLE BELLE",
+            "rarity": "legendary",
+            "customizable": false,
+            "category": "Limited Time",
+            "source": "Shop/Limited-Time Costumes",
+            "sourceLink": "/wiki/Costumes/Limited-Time_Costumes",
+            "theme": "Winter Holiday 2026",
+            "releaseDate": "2026-12-11"
         }
     ],
     "blade": [
@@ -6751,6 +6854,19 @@
             "sourceLink": "/wiki/Category:Permanent_Costumes",
             "theme": "Trumps of The Grandmaster",
             "releaseDate": "2026-01-02"
+        },
+        {
+            "heroId": "human-torch",
+            "id": "1017002",
+            "wikiLink": "/wiki/Chronal_Flare",
+            "name": "CHRONAL FLARE",
+            "rarity": "legendary",
+            "customizable": true,
+            "category": "Permanent",
+            "source": "Shop",
+            "sourceLink": "/wiki/Category:Permanent_Costumes",
+            "theme": "Incursion",
+            "releaseDate": "2026-12-04"
         }
     ],
     "black-cat": [
@@ -7481,6 +7597,19 @@
             "sourceLink": "/wiki/Category:Lucky_Draw_Costumes",
             "theme": "Pajama Party",
             "releaseDate": "2026-09-17"
+        },
+        {
+            "heroId": "jubilee",
+            "id": "1064002",
+            "wikiLink": "/wiki/Snowy_Sparkler",
+            "name": "SNOWY SPARKLER",
+            "rarity": "legendary",
+            "customizable": true,
+            "category": "Premium Event Reward",
+            "source": "Merry Winter Night",
+            "sourceLink": "/wiki/Merry_Winter_Night",
+            "theme": "Winter Holiday 2026",
+            "releaseDate": "2026-12-11"
         }
     ],
     "the-hood": [
@@ -7571,6 +7700,19 @@
             "source": "Shop",
             "sourceLink": "/wiki/Category:Permanent_Costumes",
             "releaseDate": "2026-09-11"
+        },
+        {
+            "heroId": "gorr-the-god-butcher",
+            "id": "1067002",
+            "wikiLink": "/wiki/Holiday_Horror",
+            "name": "HOLIDAY HORROR",
+            "rarity": "epic",
+            "customizable": false,
+            "category": "Free Event Reward",
+            "source": "Merry Winter Night",
+            "sourceLink": "/wiki/Merry_Winter_Night",
+            "theme": "Winter Holiday 2026",
+            "releaseDate": "2026-12-11"
         }
     ],
     "nightcrawler": [
@@ -7609,6 +7751,44 @@
             "source": "Shop",
             "sourceLink": "/wiki/Category:Permanent_Costumes",
             "releaseDate": "2026-11-13"
+        }
+    ],
+    "dracula": [
+        {
+            "heroId": "dracula",
+            "id": "1071002",
+            "wikiLink": "/wiki/Lord_of_the_Damned",
+            "name": "LORD OF THE DAMNED",
+            "rarity": "epic",
+            "customizable": false,
+            "category": "Permanent",
+            "source": "Shop",
+            "sourceLink": "/wiki/Category:Permanent_Costumes",
+            "releaseDate": "2026-12-11"
+        },
+        {
+            "heroId": "dracula",
+            "id": "1071004",
+            "wikiLink": "/wiki/Immortal_Scourge",
+            "name": "IMMORTAL SCOURGE",
+            "rarity": "rare",
+            "customizable": false,
+            "category": "Ranked Reward",
+            "source": "Competitive",
+            "sourceLink": "/wiki/Competitive#Rewards",
+            "releaseDate": "2026-12-11"
+        },
+        {
+            "heroId": "dracula",
+            "id": "1071005",
+            "wikiLink": "/wiki/Crimson_Count",
+            "name": "CRIMSON COUNT",
+            "rarity": "rare",
+            "customizable": false,
+            "category": "Permanent",
+            "source": "Shop",
+            "sourceLink": "/wiki/Category:Permanent_Costumes",
+            "releaseDate": "2026-12-11"
         }
     ]
 }

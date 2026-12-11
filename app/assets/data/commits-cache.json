@@ -1,5 +1,47 @@
 [
   {
+    "sha": "4ffa3a7daf8cc942d6d0df47294e87cb47b91cfa",
+    "node_id": "C_kwDORv7rQ9oAKDRmZmEzYTdkYWY4Y2M5NDJkNmQwZGY0NzI5NGU4N2NiNDdiOTFjZmE",
+    "commit": {
+      "author": {
+        "name": "mr-calculator",
+        "email": "mr-calculator.estimate510@slmails.com",
+        "date": "2026-12-02T08:44:01Z"
+      },
+      "committer": {
+        "name": "mr-calculator",
+        "email": "mr-calculator.estimate510@slmails.com",
+        "date": "2026-12-02T08:44:01Z"
+      },
+      "message": "Fixed a small visual issue in the profile page that caused the \"OTHER\" bar (and text) to display incorrectly after a previous update",
+      "tree": {
+        "sha": "e2be7af8e37029f26dd4dbfc3c6d46f2dcbf1e19",
+        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/trees/e2be7af8e37029f26dd4dbfc3c6d46f2dcbf1e19"
+      },
+      "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/commits/4ffa3a7daf8cc942d6d0df47294e87cb47b91cfa",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/4ffa3a7daf8cc942d6d0df47294e87cb47b91cfa",
+    "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/4ffa3a7daf8cc942d6d0df47294e87cb47b91cfa",
+    "comments_url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/4ffa3a7daf8cc942d6d0df47294e87cb47b91cfa/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "cdc63a94a3f54903dc8a130fb150c6eee96a18fb",
+        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/cdc63a94a3f54903dc8a130fb150c6eee96a18fb",
+        "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/cdc63a94a3f54903dc8a130fb150c6eee96a18fb"
+      }
+    ]
+  },
+  {
     "sha": "cdc63a94a3f54903dc8a130fb150c6eee96a18fb",
     "node_id": "C_kwDORv7rQ9oAKGNkYzYzYTk0YTNmNTQ5MDNkYzhhMTMwZmIxNTBjNmVlZTk2YTE4ZmI",
     "commit": {
@@ -5284,48 +5326,6 @@
         "sha": "b89af01ebfee4abe85c86011a4ccaf6353329c1e",
         "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/b89af01ebfee4abe85c86011a4ccaf6353329c1e",
         "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/b89af01ebfee4abe85c86011a4ccaf6353329c1e"
-      }
-    ]
-  },
-  {
-    "sha": "b89af01ebfee4abe85c86011a4ccaf6353329c1e",
-    "node_id": "C_kwDORv7rQ9oAKGI4OWFmMDFlYmZlZTRhYmU4NWM4NjAxMWE0Y2NhZjYzNTMzMjljMWU",
-    "commit": {
-      "author": {
-        "name": "mr-calculator",
-        "email": "mr-calculator.estimate510@slmails.com",
-        "date": "2026-04-17T20:48:28Z"
-      },
-      "committer": {
-        "name": "mr-calculator",
-        "email": "mr-calculator.estimate510@slmails.com",
-        "date": "2026-04-17T20:48:28Z"
-      },
-      "message": "Improved hero page UI\nChanged navigation to Overview, Customize, Estimates, Planner\nChanged calculator panel to have 2 different states (normal & arcade) for less confusion\nCustomize page now features everything in the hero settings modal",
-      "tree": {
-        "sha": "d4d93b9ab91d244e7e00e158e619ead339ab7cdb",
-        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/trees/d4d93b9ab91d244e7e00e158e619ead339ab7cdb"
-      },
-      "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/git/commits/b89af01ebfee4abe85c86011a4ccaf6353329c1e",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/b89af01ebfee4abe85c86011a4ccaf6353329c1e",
-    "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/b89af01ebfee4abe85c86011a4ccaf6353329c1e",
-    "comments_url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/b89af01ebfee4abe85c86011a4ccaf6353329c1e/comments",
-    "author": null,
-    "committer": null,
-    "parents": [
-      {
-        "sha": "fc93bb604b472799f8fc0fc5713b85bf44903b8e",
-        "url": "https://api.github.com/repos/mr-calculator/mr-calculator.github.io/commits/fc93bb604b472799f8fc0fc5713b85bf44903b8e",
-        "html_url": "https://github.com/mr-calculator/mr-calculator.github.io/commit/fc93bb604b472799f8fc0fc5713b85bf44903b8e"
       }
     ]
   }

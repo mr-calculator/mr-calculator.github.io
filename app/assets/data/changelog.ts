@@ -705,6 +705,19 @@ export const CHANGELOG = (): ChangeLogEntry[] => [
             'Improved sorting of costumes when sorting by a category (now defaults to date of release when categories are equal)'
         ]
     },
+    {
+        version: {
+            number: '2.10.0',
+            date: 'December 11, 2026',
+            time: '9:42 PM'
+        },
+        title: 'Added Dracula',
+        description: `Added the new hero Dracula, new costumes, achievements and extracted nameplates (without data)`,
+        listTitle: 'Note',
+        list: [
+            'Dracula\'s page doesn\'t have a background image as it was not in the game files (or at least I couldn\'t find it) — will fix if I can ever find it'
+        ]
+    },
 ];
 
 export function groupCommitsByVersion(commits: GitHubCommit[]):
